@@ -3,3 +3,4 @@
 b913d8b548e7143af32f1337459dfbdfd4bec63ee718f77026b0a2e81bb64526  releases/v1.0.3-4/app-release.apk
 3f5e9a2e8cd2434e3e38363e09a4b14870cdce029b56d7210ad4dd0eacee819d  releases/v1.0.4-5/app-release.apk
 cf0c963572b027ad11a831b9e70dc0cc2671dc31f8ebdc3cd6120bec70b1ced5  releases/v1.0.5-6/app-release.apk
+e034e187162e05187ffed3136791ba56e91bd816f91fa72a63621369bf5bd6da  releases/v1.0.6-7/app-release.apk

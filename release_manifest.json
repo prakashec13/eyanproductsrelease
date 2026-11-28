@@ -1,14 +1,14 @@
 {
-  "versionName": "1.0.5",
-  "revision": 6,
-  "apkPath": "releases/v1.0.5-6/app-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.5-6/app-release.apk",
+  "versionName": "1.0.6",
+  "revision": 7,
+  "apkPath": "releases/v1.0.6-7/app-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.6-7/app-release.apk",
   "changelog": [
-    "Improve thermal receipts and add optional invoice QR codes.",
-    "Add Eyan logo to QR product labels and update attribution."
+    "Improve checkout change tracking and payment entry.",
+    "Update dashboard reconciliation and purchasing workflows."
   ],
   "forceUpdate": false,
   "minSupportedRevision": 1,
-  "sha256": "cf0c963572b027ad11a831b9e70dc0cc2671dc31f8ebdc3cd6120bec70b1ced5",
-  "sizeBytes": 94400040
+  "sha256": "e034e187162e05187ffed3136791ba56e91bd816f91fa72a63621369bf5bd6da",
+  "sizeBytes": 94416504
 }

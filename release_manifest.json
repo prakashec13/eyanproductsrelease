@@ -1,14 +1,13 @@
 {
-  "versionName": "1.0.6",
-  "revision": 7,
-  "apkPath": "releases/v1.0.6-7/app-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.6-7/app-release.apk",
+  "versionName": "1.0.7",
+  "revision": 8,
+  "apkPath": "releases/v1.0.7-8/app-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.7-8/app-release.apk",
   "changelog": [
-    "Improve checkout change tracking and payment entry.",
-    "Update dashboard reconciliation and purchasing workflows."
+    "Improve thermal invoice contrast and readability."
   ],
   "forceUpdate": false,
   "minSupportedRevision": 1,
-  "sha256": "e034e187162e05187ffed3136791ba56e91bd816f91fa72a63621369bf5bd6da",
-  "sizeBytes": 94416504
+  "sha256": "03faa76560eb80b524ab72e5542a4230117844de9970e10cd3666eecba58a6cf",
+  "sizeBytes": 94432888
 }

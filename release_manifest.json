@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.7",
-  "revision": 8,
-  "apkPath": "releases/v1.0.7-8/app-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.7-8/app-release.apk",
+  "versionName": "1.0.8",
+  "revision": 9,
+  "apkPath": "releases/v1.0.8-9/app-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.8-9/app-release.apk",
   "changelog": [
-    "Improve thermal invoice contrast and readability."
+    "Print a larger, darker Eyan logo on thermal receipts."
   ],
   "forceUpdate": false,
   "minSupportedRevision": 1,
-  "sha256": "03faa76560eb80b524ab72e5542a4230117844de9970e10cd3666eecba58a6cf",
-  "sizeBytes": 94432888
+  "sha256": "f52e88f6958e702b55f26c5f8cfd13409295a46118fca74b976dfa177fc016fc",
+  "sizeBytes": 94449272
 }

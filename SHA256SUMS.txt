@@ -6,3 +6,4 @@ cf0c963572b027ad11a831b9e70dc0cc2671dc31f8ebdc3cd6120bec70b1ced5  releases/v1.0.
 e034e187162e05187ffed3136791ba56e91bd816f91fa72a63621369bf5bd6da  releases/v1.0.6-7/app-release.apk
 03faa76560eb80b524ab72e5542a4230117844de9970e10cd3666eecba58a6cf  releases/v1.0.7-8/app-release.apk
 f52e88f6958e702b55f26c5f8cfd13409295a46118fca74b976dfa177fc016fc  releases/v1.0.8-9/app-release.apk
+50ff1a905b23db3f987d973923f32ebdb10ea39e0db6b70701c9dec7ef5ad1d0  releases/v1.0.9-10/app-release.apk

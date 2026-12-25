@@ -1,13 +1,15 @@
 {
-  "versionName": "1.0.8",
-  "revision": 9,
-  "apkPath": "releases/v1.0.8-9/app-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.8-9/app-release.apk",
+  "versionName": "1.0.9",
+  "revision": 10,
+  "apkPath": "releases/v1.0.9-10/app-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.9-10/app-release.apk",
   "changelog": [
-    "Print a larger, darker Eyan logo on thermal receipts."
+    "Speed up dashboard, reports and inventory search.",
+    "Add offline font choices and improve customer suggestions.",
+    "Improve payment entry, stock reconciliation, returns and thermal receipts."
   ],
   "forceUpdate": false,
   "minSupportedRevision": 1,
-  "sha256": "f52e88f6958e702b55f26c5f8cfd13409295a46118fca74b976dfa177fc016fc",
-  "sizeBytes": 94449272
+  "sha256": "50ff1a905b23db3f987d973923f32ebdb10ea39e0db6b70701c9dec7ef5ad1d0",
+  "sizeBytes": 98356432
 }

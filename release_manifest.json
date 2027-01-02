@@ -1,15 +1,14 @@
 {
-  "versionName": "1.0.9",
-  "revision": 10,
-  "apkPath": "releases/v1.0.9-10/app-release.apk",
-  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.9-10/app-release.apk",
+  "versionName": "1.0.10",
+  "revision": 11,
+  "apkPath": "releases/v1.0.10-11/app-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/prakashec13/eyanproductsrelease/main/releases/v1.0.10-11/app-release.apk",
   "changelog": [
-    "Speed up dashboard, reports and inventory search.",
-    "Add offline font choices and improve customer suggestions.",
-    "Improve payment entry, stock reconciliation, returns and thermal receipts."
+    "Print the product name and quantity × selling price on the same thermal receipt row.",
+    "Remove the extra browser focus outline around web text boxes."
   ],
   "forceUpdate": false,
   "minSupportedRevision": 1,
-  "sha256": "50ff1a905b23db3f987d973923f32ebdb10ea39e0db6b70701c9dec7ef5ad1d0",
-  "sizeBytes": 98356432
+  "sha256": "1b62aed0c999e3bc1368c97ac1fdef939b2737ebfd307a809b0d12e84441efdc",
+  "sizeBytes": 98356428
 }
